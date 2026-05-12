@@ -1,0 +1,74 @@
+.navbar {
+  background-color: #1135c7;
+  color: white;
+  width: 100%;
+  height: 56px;
+  z-index: 1;
+}
+
+.navbarContainer {
+  background-color: black;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 30px;
+  height: 100%;
+  width: 100%;
+  box-shadow: 0px 0px 10px 0.5px #4a4a4a;
+  padding: 4px;
+  transition: 0.3s ease-in-out;
+}
+
+.navbarContainerLogo {
+  padding: 5px;
+  border: 2px solid transparent;
+  transition: 0.3s ease-in-out;
+}
+
+.navbarContainerLogo:hover {
+  border: 2px solid white;
+}
+
+.shoppingIcon {
+  /* icon */
+  font-size: 2rem;
+}
+
+.navbarCategory {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  border: 2px solid transparent;
+  transition: 0.3s ease-in-out;
+}
+
+.navbarCategory:hover {
+  border: 2px solid white;
+}
+
+.navbarCreate {
+  text-decoration: none;
+  color: white;
+}
+
+.navbarCreateSpan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 10px;
+  border: 2px solid transparent;
+  transition: 0.3s ease-in-out;
+}
+
+.navbarCreateSpan:hover {
+  border: 2px solid white;
+}
+
+.navbarToggle {
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

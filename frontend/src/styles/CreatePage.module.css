@@ -1,0 +1,85 @@
+.createPageContainer {
+  background-color: #ffeded;
+  width: 100%;
+  height: calc(100vh - 56px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.createPageContent {
+  /* border: 2px solid purple; */
+  height: fit-content;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background-color: #e2ed4ab0;
+  box-shadow: 0px 0px 10px 0.2px #321929;
+  border-radius: 5px;
+}
+
+.createPageContent h1 {
+  font-size: 40px;
+}
+
+.createPagetitle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.arrowBackIcon {
+  margin-right: 5px;
+  text-decoration: none;
+  color: black;
+}
+
+.createPageInputs {
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.createPageInputs label {
+  font-weight: 500;
+}
+
+.createPageInputs input {
+  /* background-color: black; */
+  padding: 10px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.489);
+}
+
+.createPageInputs input:focus {
+  outline: none;
+}
+
+.createPageAction {
+  width: 100%;
+}
+
+.createPageAction button {
+  width: 100%;
+  padding: 10px;
+  background-color: rgb(255, 48, 48);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  box-shadow: 2px 5px 5px #321929;
+  transition: 0.3s;
+}
+
+.createPageAction button:hover {
+  background-color: rgb(255, 16, 16);
+}

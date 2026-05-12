@@ -1,0 +1,86 @@
+.productLoading {
+  height: calc(100vh - 56px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.productBox {
+  /* height: calc(100vh - 56px); */
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  margin: 20px 10px 10px 10px;
+  position: relative;
+}
+
+.productContent {
+  border: 3px solid black;
+  height: fit-content;
+  width: fit-content;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+.productImage {
+  display: block;
+  object-fit: cover;
+  border-radius: 5px 5px 0px 0px;
+}
+
+.productDescription {
+  background-color: #2a2a2a;
+  color: white;
+  padding: 10px 10px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.productBoxActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.editBtn {
+  padding: 10px 35px 10px 35px;
+  margin: 5px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  background: rgb(54, 54, 255);
+  color: white;
+  border: none;
+  border-radius: 3px;
+}
+
+.deleteBtn {
+  padding: 10px 30px 10px 30px;
+  margin: 5px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  background: rgb(255, 56, 56);
+  color: white;
+  border: none;
+  border-radius: 3px;
+}
+
+/* responsive code */
+@media (max-width: 350px) {
+  .productBox {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 900px) {
+  .productBox {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 1000px) {
+  .productBox {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
