@@ -12,7 +12,10 @@ const HomePage = () => {
   useEffect(() => {
     const fetchProductsFromDataBase = async () => {
       try {
-        const url = "http://localhost:3000/api/products";
+        const url =
+          import.meta.env.MODE === "development"
+            ? "http://localhost:3000/api/products"
+            : "/api/products";
         const response = await fetch(url, {
           method: "GET",
         });
@@ -43,7 +46,10 @@ const HomePage = () => {
     }
 
     try {
-      const url = `http://localhost:3000/api/products/${id}`;
+      const url =
+        import.meta.env.MODE === "development"
+          ? `http://localhost:3000/api/products/${id}`
+          : `/api/products/${id}`;
       const response = await fetch(url, {
         method: "DELETE",
       });

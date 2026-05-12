@@ -18,7 +18,10 @@ const CreatePage = () => {
     }
     // POST request
     try {
-      const url = "http://localhost:3000/api/products";
+      const url =
+        import.meta.env.MODE === "development"
+          ? "http://localhost:3000/api/products"
+          : "/api/products";
       const response = await fetch(url, {
         method: "POST",
         headers: {
